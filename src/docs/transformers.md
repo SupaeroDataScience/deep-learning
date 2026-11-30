@@ -4,6 +4,11 @@
 
 [BE Classification avec BERT](Transformers/BE_Transformers_BERT.ipynb)
 
+
+[Cours LLM](Transformers/llm.pdf)
+
+[BE LLM](Transformers/TCTIA_BE_LLM.ipynb)
+
 ## Ressources supplémentaires
 
 + [The Illustrated Transformer](https://jalammar.github.io/illustrated-transformer/)
