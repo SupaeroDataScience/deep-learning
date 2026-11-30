@@ -1,19 +1,10 @@
 # Transformers
 
-* [Home](https://supaerodatascience.github.io/deep-learning/)
-* [Github repository](https://github.com/SupaeroDataScience/deep-learning/)
+[Cours Transformers](Transformers/Transformers.pdf)
 
-This class introduces attention mechanisms in detail and presents the Transformer architecture, with an example in NLP. It is very tied to the [NLP class](https://supaerodatascience.github.io/deep-learning/NLP.html).
+[BE Classification avec BERT](Transformers/BE_Transformers_BERT.ipynb)
 
-[Attention notebook source](https://github.com/SupaeroDataScience/deep-learning/blob/main/transformers/Neural_Self_Attention_.ipynb)
-
-[Attention notebook on Colab](https://colab.research.google.com/github/SupaeroDataScience/deep-learning/blob/main/transformers/Neural_Self_Attention_.ipynb)
-
-[Mini Transformer notebook source](https://github.com/SupaeroDataScience/deep-learning/blob/main/transformers/Mini_Transformer.ipynb)
-
-[Mini Transformer notebook on Colab](https://colab.research.google.com/github/SupaeroDataScience/deep-learning/blob/main/transformers/Mini_Transformer.ipynb)
-
-## Additional Resources
+## Ressources supplémentaires
 
 + [The Illustrated Transformer](https://jalammar.github.io/illustrated-transformer/)
 + [Illustrated Transformer notebook](https://github.com/SupaeroDataScience/deep-learning/blob/main/transformers/Transformer_Architecture_2025.ipynb), version [on Colab](https://colab.research.google.com/github/SupaeroDataScience/deep-learning/blob/main/transformers/Transformer_Architecture_2025.ipynb)
