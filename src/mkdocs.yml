@@ -40,7 +40,7 @@ nav:
       - Sequential Data and NLP:
         - RNNs: RNN.md
         - Transformers: transformers.md
-        - LLM: NLP.md
+        - LLM: transformers.md
         - RAG: RAG.md
       - Evaluation: evaluation.md    
     

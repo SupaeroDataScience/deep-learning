@@ -29,5 +29,5 @@ Schedule | | |
 24/11 AM| [Image generation, pt 1](GAN.md) | VAEs and GANs |
 24/11 PM| [Image generation, pt 2](GAN.md) | Diffusion Models |
 30/11 PM| [Transformers](transformers.md) | the Transformer architecture |
-01/12 AM| [LLMs](NLP.md) | Large Language Models |
+01/12 AM| [LLMs](transformers.md) | Large Language Models |
 01/12 PM| [Retrieval-Augmented Generation](RAG.md) | RAG |
