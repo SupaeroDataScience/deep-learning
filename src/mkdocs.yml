@@ -42,7 +42,7 @@ nav:
         - Transformers: transformers.md
         - LLM: transformers.md
         - RAG: RAG.md
-      - Evaluation: evaluation.md    
+      - Projet: projet.md    
     
     - Reinforcement learning: https://supaerodatascience.github.io/reinforcement-learning/
 
